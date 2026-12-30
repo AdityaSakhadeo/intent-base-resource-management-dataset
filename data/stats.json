@@ -1,0 +1,26 @@
+{
+  "train": {
+    "examples": 28840,
+    "by_kind": {
+      "phase2": 14920,
+      "phase1": 9600,
+      "ner": 3520,
+      "uf": 800
+    },
+    "max_chars": 1876,
+    "mean_chars": 1298,
+    "approx_max_tokens": 536
+  },
+  "validation": {
+    "examples": 3609,
+    "by_kind": {
+      "phase2": 1865,
+      "phase1": 1204,
+      "ner": 440,
+      "uf": 100
+    },
+    "max_chars": 1877,
+    "mean_chars": 1300,
+    "approx_max_tokens": 536
+  }
+}
